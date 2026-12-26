@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "has_dock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "couriers:dock"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "couriers:block/dock_base",
+    "description": {
+      "translate": "advancements.couriers.root.description"
+    },
+    "icon": {
+      "id": "couriers:dock"
+    },
+    "title": {
+      "translate": "advancements.couriers.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_dock"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

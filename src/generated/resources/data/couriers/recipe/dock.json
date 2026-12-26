@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "#c:barrels/wooden",
+    "C": "#c:ingots/copper",
+    "I": "#c:ingots/iron",
+    "R": "#c:dusts/redstone",
+    "S": "minecraft:smooth_stone_slab"
+  },
+  "pattern": [
+    "SSS",
+    "CBC",
+    "IRI"
+  ],
+  "result": {
+    "id": "couriers:dock"
+  }
+}

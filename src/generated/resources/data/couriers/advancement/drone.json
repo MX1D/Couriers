@@ -1,0 +1,32 @@
+{
+  "parent": "couriers:root",
+  "criteria": {
+    "has_drone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "couriers:drone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.couriers.drone.description"
+    },
+    "icon": {
+      "id": "couriers:drone"
+    },
+    "title": {
+      "translate": "advancements.couriers.drone.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_drone"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

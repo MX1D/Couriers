@@ -1,0 +1,38 @@
+{
+  "parent": "couriers:drone",
+  "criteria": {
+    "has_upgrades": {
+      "conditions": {
+        "items": [
+          {
+            "items": "couriers:speed_upgrade"
+          },
+          {
+            "items": "couriers:cargo_upgrade"
+          },
+          {
+            "items": "couriers:range_upgrade"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.couriers.upgrades.description"
+    },
+    "icon": {
+      "id": "couriers:speed_upgrade"
+    },
+    "title": {
+      "translate": "advancements.couriers.upgrades.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_upgrades"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

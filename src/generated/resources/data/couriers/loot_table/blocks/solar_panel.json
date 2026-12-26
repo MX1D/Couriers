@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "couriers:solar_panel"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "couriers:blocks/solar_panel"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "couriers:block/dock",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "couriers:block/dock"
+    },
+    "facing=south": {
+      "model": "couriers:block/dock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "couriers:block/dock",
+      "y": 270
+    }
+  }
+}

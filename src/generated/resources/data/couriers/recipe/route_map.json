@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:compass",
+    "P": "minecraft:paper",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "PRP",
+    "PCP",
+    "PRP"
+  ],
+  "result": {
+    "id": "couriers:route_map"
+  }
+}

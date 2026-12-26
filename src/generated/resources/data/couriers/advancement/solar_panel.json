@@ -1,0 +1,32 @@
+{
+  "parent": "couriers:root",
+  "criteria": {
+    "has_panel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "couriers:solar_panel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.couriers.solar_panel.description"
+    },
+    "icon": {
+      "id": "couriers:solar_panel"
+    },
+    "title": {
+      "translate": "advancements.couriers.solar_panel.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_panel"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

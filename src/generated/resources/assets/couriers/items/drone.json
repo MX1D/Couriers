@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "couriers:item/drone",
+    "model": {
+      "type": "couriers:drone"
+    }
+  }
+}

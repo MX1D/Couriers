@@ -1,0 +1,56 @@
+{
+  "drone.crash": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.iron_golem.damage",
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.couriers.drone.crash"
+  },
+  "drone.hum": {
+    "sounds": [
+      {
+        "attenuation_distance": 20,
+        "name": "mob/bee/loop2",
+        "pitch": 1.2,
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.couriers.drone.hum"
+  },
+  "drone.land": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.iron_trapdoor.close",
+        "pitch": 1.4,
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.couriers.drone.land"
+  },
+  "drone.takeoff": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "entity.breeze.slide",
+        "pitch": 1.5,
+        "volume": 0.35
+      }
+    ],
+    "subtitle": "subtitles.couriers.drone.takeoff"
+  },
+  "drone.unload": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.barrel.open",
+        "pitch": 1.3,
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.couriers.drone.unload"
+  }
+}

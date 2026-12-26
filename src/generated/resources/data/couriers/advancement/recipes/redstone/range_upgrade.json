@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_drone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "couriers:drone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "couriers:range_upgrade"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_drone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "couriers:range_upgrade"
+    ]
+  }
+}

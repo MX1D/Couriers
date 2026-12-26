@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "#c:ingots/copper",
+    "I": "#c:ingots/iron"
+  },
+  "pattern": [
+    "ICI"
+  ],
+  "result": {
+    "count": 2,
+    "id": "couriers:rotor"
+  }
+}

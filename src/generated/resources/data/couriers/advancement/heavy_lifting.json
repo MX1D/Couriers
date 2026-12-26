@@ -1,0 +1,29 @@
+{
+  "parent": "couriers:first_delivery",
+  "criteria": {
+    "delivered": {
+      "conditions": {
+        "items": 512
+      },
+      "trigger": "couriers:delivery"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.couriers.heavy_lifting.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "couriers:cargo_upgrade"
+    },
+    "title": {
+      "translate": "advancements.couriers.heavy_lifting.title"
+    }
+  },
+  "requirements": [
+    [
+      "delivered"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

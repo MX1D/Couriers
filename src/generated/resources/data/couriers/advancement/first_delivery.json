@@ -1,0 +1,25 @@
+{
+  "parent": "couriers:drone",
+  "criteria": {
+    "delivered": {
+      "trigger": "couriers:delivery"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.couriers.first_delivery.description"
+    },
+    "icon": {
+      "id": "couriers:route_map"
+    },
+    "title": {
+      "translate": "advancements.couriers.first_delivery.title"
+    }
+  },
+  "requirements": [
+    [
+      "delivered"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

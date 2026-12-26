@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "#c:storage_blocks/redstone",
+    "C": "#c:chests/wooden",
+    "G": "#c:glass_panes",
+    "I": "#c:ingots/iron",
+    "R": "couriers:rotor"
+  },
+  "pattern": [
+    "RGR",
+    "IBI",
+    "RCR"
+  ],
+  "result": {
+    "id": "couriers:drone"
+  }
+}

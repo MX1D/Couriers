@@ -1,0 +1,28 @@
+{
+  "parent": "couriers:first_delivery",
+  "criteria": {
+    "delivered": {
+      "conditions": {
+        "distance": 256
+      },
+      "trigger": "couriers:delivery"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.couriers.long_haul.description"
+    },
+    "icon": {
+      "id": "couriers:rotor"
+    },
+    "title": {
+      "translate": "advancements.couriers.long_haul.title"
+    }
+  },
+  "requirements": [
+    [
+      "delivered"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
